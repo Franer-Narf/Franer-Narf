@@ -50,12 +50,6 @@
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/francisco-ar%C3%A9valo-32114127b"><img src="assets/boton-linkedin.svg" width="180" alt="LinkedIn"></a>
-</p>
-
-<br>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/separador-oscuro.svg">
     <img src="assets/separador-claro.svg" width="600" alt="">

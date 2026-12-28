@@ -8,7 +8,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/nombre-oscuro.svg">
-    <img src="assets/nombre-claro.svg" width="600" alt="Francisco Javier Arévalo">
+    <img src="assets/nombre-claro.svg" width="600" alt="Franer">
   </picture>
 </p>
 
